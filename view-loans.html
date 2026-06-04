@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Loan Management</title>
+
+<link rel="stylesheet" href="css/view-loans.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-page">
+
+    <div class="sidebar">
+
+        <div class="logo">
+            🏦 MyFinBank
+        </div>
+
+        <h2>Admin Panel</h2>
+
+        <a href="admin-dashboard.html">
+            📊 Dashboard
+        </a>
+
+        <a href="view-customers.html">
+            👥 Customers
+        </a>
+
+        <a href="view-loans.html">
+            🏦 Loans
+        </a>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="header-card">
+
+            <h1>Loan Management</h1>
+
+            <p>
+                Review and manage all customer loan applications
+            </p>
+
+        </div>
+
+        <div class="table-card">
+
+            <table class="loan-table">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Loan No</th>
+                        <th>Customer</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Tenure</th>
+                        <th>Interest</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="loansContainer">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/view-loans.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recurring Deposit Calculator</title>
+
+<link rel="stylesheet" href="css/recurringdeposit.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <a href="customer-dashboard.html" class="back-btn">
+    ← Dashboard
+</a>
+
+<div class="rd-page">
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="info-card">
+
+            <h3>Smart RD Investments</h3>
+
+            <p>Monthly Savings • Higher Returns</p>
+
+        </div>
+
+        <h1>
+            Recurring Deposit Calculator
+        </h1>
+
+        <p>
+            Invest monthly and build wealth steadily with guaranteed returns and flexible tenure options.
+        </p>
+
+        <div class="feature-box">
+
+            <div>💰 Monthly Savings</div>
+
+            <div>📈 Compound Growth</div>
+
+            <div>🔒 Secure Investment</div>
+
+        </div>
+
+    </div>
+
+
+    <div class="right-panel">
+
+        <div class="rd-card">
+
+            <h2>
+                🏦 Recurring Deposit
+            </h2>
+
+            <div class="input-group">
+
+                <label>Monthly Deposit</label>
+
+                <input
+                type="number"
+                id="monthlyDeposit"
+                placeholder="Enter Monthly Deposit">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Interest Rate (%)</label>
+
+                <input
+                type="number"
+                id="interestRate"
+                placeholder="Enter Interest Rate"
+                step="0.1">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Tenure (Months)</label>
+
+                <input
+                type="number"
+                id="tenure"
+                placeholder="Enter Tenure">
+
+            </div>
+
+            <button onclick="calculateRD()">
+                Calculate RD
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<section class="result-section">
+
+    <div id="result"></div>
+
+</section>
+
+<script src="js/recurringdeposit.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Balance Enquiry</title>
+
+<link rel="stylesheet" href="css/balance.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<a href="customer-dashboard.html" class="back-btn">
+← Dashboard
+</a>
+
+<div class="balance-page">
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="live-balance-card">
+
+            <h3>Today's Banking</h3>
+
+            <p>Fast • Secure • Trusted</p>
+
+        </div>
+
+        <h1>
+            Check Balance
+        </h1>
+
+        <p>
+            View your account balance instantly with secure banking access.
+        </p>
+
+        <div class="feature-box">
+
+            <div>⚡ Instant Results</div>
+            <div>🔒 Secure Access</div>
+            <div>✅ Real-time Balance</div>
+
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="balance-card">
+
+            <h2>💳 Balance Enquiry</h2>
+
+            <div class="input-group">
+
+                <label>
+                    Account Number
+                </label>
+
+               <input
+type="text"
+id="accountNumber"
+placeholder="Loading Account..."
+readonly>
+
+            </div>
+
+            <button onclick="checkBalance()">
+                Check Balance
+            </button>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/balance.js"></script>
+
+</body>
+
+</html>

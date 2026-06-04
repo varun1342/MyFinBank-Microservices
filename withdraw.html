@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deposit Money</title>
+
+<link rel="stylesheet" href="css/withdraw.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<a href="customer-dashboard.html" class="back-btn">
+    ← Dashboard
+</a>
+
+<body>
+
+   
+
+<div class="deposit-page">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="live-balance-card">
+
+    <h3>Today's Banking</h3>
+
+    <p>Fast • Secure • Trusted</p>
+
+</div>
+
+        <h1>
+            Withdraw Funds
+        </h1>
+
+        <p>
+            Instantly withdraw money to your account with secure banking transactions.
+        </p>
+
+        <div class="feature-box">
+
+            <div>⚡ Instant Processing</div>
+            <div>🔒 Secure Banking</div>
+            <div>✅ Real-time Balance Update</div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right-panel">
+
+        <div class="deposit-card">
+
+            <h2>💸 Withdraw Money</h2>
+
+            <form id="withdrawForm">
+
+                <div class="input-group">
+
+                    <label>
+                        Account Number
+                    </label>
+
+                   <input
+type="text"
+id="accountNumber"
+placeholder="Loading Account..."
+readonly
+required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Enter Withdraw Amount"
+                        required>
+
+                </div>
+
+                <button type="submit">
+                    Withdraw Money
+                </button>
+
+            </form>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/withdraw.js"></script>
+
+</body>
+
+</html>

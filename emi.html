@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EMI Calculator</title>
+
+<link rel="stylesheet" href="css/emi.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<a href="customer-dashboard.html" class="back-btn">
+← Dashboard
+</a>
+
+<div class="page">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <h1>
+            EMI Calculator
+        </h1>
+
+        <p>
+            Calculate your monthly loan installment instantly with accurate repayment details and interest breakdown.
+        </p>
+
+        <div class="feature-box">
+
+            <div>
+                📊 Instant EMI Calculation
+            </div>
+
+            <div>
+                💰 Interest Breakdown
+            </div>
+
+            <div>
+                ⚡ Real Time Results
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div class="emi-card">
+
+            <h2>
+                🧮 EMI Calculator
+            </h2>
+
+            <form id="emiForm">
+
+                <div class="input-group">
+
+                    <label>
+                        Loan Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="loanAmount"
+                        placeholder="Enter Loan Amount"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        Interest Rate (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="interestRate"
+                        placeholder="Enter Interest Rate"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        Tenure (Months)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="tenure"
+                        placeholder="Enter Tenure"
+                        required>
+
+                </div>
+
+                <button type="submit">
+                    Calculate EMI
+                </button>
+
+            </form>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/emi.js"></script>
+
+</body>
+</html>

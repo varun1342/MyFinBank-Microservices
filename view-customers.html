@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Management</title>
+
+<link rel="stylesheet" href="css/view-customers.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-page">
+
+    <div class="sidebar">
+
+        <div class="logo">
+            🏦 MyFinBank
+        </div>
+
+        <h2>
+            Admin Panel
+        </h2>
+
+        <a href="admin-dashboard.html">
+            📊 Dashboard
+        </a>
+
+        <a class="active-link" href="view-customers.html">
+            👥 Customers
+        </a>
+
+        <a class="active-link" href="view-loans.html">
+            🏦 Loans
+        </a>
+
+    </div>
+
+
+   <div class="main-content">
+
+    <div class="header-card">
+        <h1>Customer Management</h1>
+        <p>View and manage all registered customers</p>
+    </div>
+
+    <div class="table-card">
+
+        <table class="customer-table">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="customersContainer">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+</div>
+
+<script src="js/view-customers.js"></script>
+
+</body>
+
+</html>

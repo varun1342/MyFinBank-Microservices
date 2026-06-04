@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transfer Money</title>
+
+<link rel="stylesheet" href="css/transfer.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <a href="customer-dashboard.html" class="back-btn">
+    ← Dashboard
+</a>
+
+<div class="deposit-page">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="live-balance-card">
+
+            <h3>Today's Banking</h3>
+
+            <p>Fast • Secure • Trusted</p>
+
+        </div>
+
+        <h1>
+            Transfer Funds
+        </h1>
+
+        <p>
+            Move money instantly between accounts with secure banking transactions.
+        </p>
+
+        <div class="feature-box">
+
+            <div>⚡ Instant Transfer</div>
+            <div>🔒 Secure Banking</div>
+            <div>✅ Real-time Update</div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div class="deposit-card">
+
+            <h2>🔄 Transfer Money</h2>
+
+            <form id="transferForm">
+
+                <div class="input-group">
+
+                    <label>
+                        From Account
+                    </label>
+
+                    <input
+                    type="text"
+                    id="fromAccountNumber"
+                    placeholder="Loading Account..."
+                    readonly
+                    required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        To Account
+                    </label>
+
+                    <input
+                    type="text"
+                    id="toAccountNumber"
+                    placeholder="Enter Receiver Account Number"
+                    required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        Receiver Status
+                    </label>
+
+                    <input
+                    type="text"
+                    id="receiverName"
+                    placeholder="Account Validation"
+                    readonly>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        Amount
+                    </label>
+
+                    <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter Transfer Amount"
+                    required>
+
+                </div>
+
+                <button type="submit">
+                    Transfer Money
+                </button>
+
+            </form>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/transfer.js"></script>
+
+</body>
+
+</html>

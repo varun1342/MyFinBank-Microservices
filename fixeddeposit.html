@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fixed Deposit Calculator</title>
+
+<link rel="stylesheet" href="css/fixeddeposit.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <a href="customer-dashboard.html" class="back-btn">
+    ← Dashboard
+</a>
+
+<div class="fd-page">
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="info-card">
+            <h3>Smart FD Investments</h3>
+            <p>Safe • Secure • High Returns</p>
+        </div>
+
+        <h1>
+            Fixed Deposit Calculator
+        </h1>
+
+        <p>
+            Grow your savings with guaranteed returns and secure long-term investments.
+        </p>
+
+        <div class="feature-box">
+
+            <div>💰 Guaranteed Returns</div>
+
+            <div>📈 Compound Growth</div>
+
+            <div>🔒 Safe Investment</div>
+
+        </div>
+
+    </div>
+
+
+    <div class="right-panel">
+
+        <div class="fd-card">
+
+            <h2>🏦 Fixed Deposit</h2>
+
+            <form id="fdForm">
+
+                <div class="input-group">
+
+                    <label>Deposit Amount</label>
+
+                    <input
+                    type="number"
+                    id="principal"
+                    placeholder="Enter Deposit Amount"
+                    required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Interest Rate (%)</label>
+
+                    <input
+                    type="number"
+                    id="rate"
+                    placeholder="Enter Interest Rate"
+                    step="0.1"
+                    required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Investment Period (Years)</label>
+
+                    <input
+                    type="number"
+                    id="years"
+                    placeholder="Enter Years"
+                    required>
+
+                </div>
+
+                <button type="submit">
+                    Calculate FD
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<section class="result-section">
+
+    <div id="result"></div>
+
+</section>
+
+<script src="js/fixeddeposit.js"></script>
+
+</body>
+</html>

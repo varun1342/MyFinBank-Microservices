@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="css/customer-dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-bar">
+
+<div class="logo">
+🏦 MyFinBank
+</div>
+
+<div class="top-actions">
+
+<a href="notifications.html" class="notification-btn">
+🔔
+</a>
+
+<div class="profile-section">
+
+<div
+class="avatar"
+id="avatarText"
+onclick="toggleProfile()">
+V
+</div>
+
+<div
+class="profile-popup"
+id="profilePopup">
+
+<button
+class="logout-btn"
+onclick="logoutCustomer()">
+Logout
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="welcome-card">
+
+<div>
+
+<h1>
+Welcome Back,
+<span id="welcomeName">
+Customer
+</span>
+👋
+</h1>
+
+<p>
+Secure Banking • Instant Transfers • Smart Savings
+</p>
+
+</div>
+
+<div class="balance-box">
+
+<span>Available Balance</span>
+
+<h2 id="welcomeBalance">
+₹0
+</h2>
+
+</div>
+
+</div>
+
+<div class="stats-grid">
+
+<div class="stat-card">
+<h3>Customer Name</h3>
+<span id="customerNameCard">--</span>
+</div>
+
+<div class="stat-card">
+<h3>Account Type</h3>
+<span id="accountType">--</span>
+</div>
+
+<div class="stat-card">
+<h3>Status</h3>
+<span id="customerStatusCard">--</span>
+</div>
+
+<div class="stat-card">
+<h3>Account Number</h3>
+<span id="accountNumberCard">--</span>
+</div>
+
+</div>
+
+<h2 class="section-title">
+Banking Services
+</h2>
+
+<div class="service-grid">
+
+<a href="deposit.html" class="service-card">
+💰 Deposit
+</a>
+
+<a href="withdraw.html" class="service-card">
+💸 Withdraw
+</a>
+
+<a href="transfer.html" class="service-card">
+🔄 Transfer
+</a>
+
+<a href="balance.html" class="service-card">
+💳 Balance
+</a>
+
+<a href="loan.html" class="service-card">
+🏦 Loan Services
+</a>
+
+<a href="transactions.html" class="service-card">
+📜 Transactions
+</a>
+
+<a href="fixeddeposit.html" class="service-card">
+💎 Fixed Deposit
+</a>
+
+<a href="recurringdeposit.html" class="service-card">
+📈 Recurring Deposit
+</a>
+
+<a href="emi.html" class="service-card">
+🧮 EMI Calculator
+</a>
+
+<a href="customer-chat.html" class="service-card">
+    💬 Chat Support
+</a>
+
+
+</div>
+
+</div>
+
+<script src="js/customer-dashboard.js"></script>
+
+</body>
+</html>

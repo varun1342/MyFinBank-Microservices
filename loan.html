@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Apply Loan</title>
+
+<link rel="stylesheet" href="css/loan.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <a href="customer-dashboard.html" class="back-btn">
+    ← Dashboard
+</a>
+
+<div class="loan-page">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="brand">
+            🏦 MyFinBank
+        </div>
+
+        <div class="info-card">
+
+            <h3>
+                Smart Loan Services
+            </h3>
+
+            <p>
+                Quick • Secure • Trusted
+            </p>
+
+        </div>
+
+        <h1>
+            Apply For Loan
+        </h1>
+
+        <p>
+            Get instant access to personal, home, education and car loans with attractive interest rates and flexible repayment options.
+        </p>
+
+        <div class="feature-box">
+
+            <div>
+                ⚡ Instant Processing
+            </div>
+
+            <div>
+                🏠 Home & Personal Loans
+            </div>
+
+            <div>
+                📈 Flexible EMI Options
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div class="loan-card">
+
+            <h2>
+                🏦 Apply Loan
+            </h2>
+
+           <form id="loanForm">
+
+<div class="row">
+
+<div class="input-group">
+<label>Loan Amount</label>
+<input
+type="number"
+id="loanAmount"
+placeholder="Enter Loan Amount"
+required>
+</div>
+
+<div class="input-group">
+<label>Loan Type</label>
+<select id="loanType" required>
+<option value="" disabled selected>
+Choose Loan Type
+</option>
+<option value="PERSONAL">Personal Loan</option>
+<option value="HOME">Home Loan</option>
+<option value="CAR">Car Loan</option>
+<option value="EDUCATION">Education Loan</option>
+</select>
+</div>
+
+</div>
+
+<div class="input-group">
+<label>Tenure (Months)</label>
+<input
+type="number"
+id="tenureMonths"
+placeholder="Enter Tenure"
+required>
+</div>
+
+<button type="submit">
+Apply Loan
+</button>
+
+</form>
+        </div>
+
+    </div>
+
+</div>
+
+<section class="result-section">
+    <div id="result"></div>
+</section>
+
+<script src="js/loan.js"></script>
+
+</body>
+
+</html>
